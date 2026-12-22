@@ -21,6 +21,17 @@ Magyar nyelvű, ingyenesen használható Windows asztali alkalmazás a sorozatok
 - Kézi és automatikus biztonsági mentés.
 - JSON-mentések visszaállítása.
 - Magyar nyelvű telepítő és eltávolító.
+## Képernyőképek
+
+<img width="1920" height="1080" alt="01_Fokepernyo" src="https://github.com/user-attachments/assets/011c1e0e-ad12-4def-b83a-4e1b401a8ac6" />
+
+<img width="1920" height="1080" alt="02_Szinvilag" src="https://github.com/user-attachments/assets/1637055c-269d-4825-92e5-5d03906b447d" />
+
+<img width="1920" height="1080" alt="03_Nyelvi_jelolesek" src="https://github.com/user-attachments/assets/24073422-aad7-446e-a705-6016a6dd6ba2" />
+
+<img width="1920" height="1080" alt="04_Ujdonsagok" src="https://github.com/user-attachments/assets/7919ff3a-5235-427d-8207-0eb6607ae99d" />
+
+<img width="1920" height="1080" alt="05_Biztonsagi_mentes" src="https://github.com/user-attachments/assets/e974802f-0646-4cc2-be35-a72e47300ef7" />
 
 ## Telepítés
 
