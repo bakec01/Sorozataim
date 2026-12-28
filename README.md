@@ -1,186 +1,160 @@
 # Sorozataim
 
-**Free desktop TV series and episode tracker for Windows.**
+Free desktop TV series and episode tracker for Windows.
 
-**Ingyenes, kompakt Windows sorozatkövető – borítók, évadok, részek.**
+Ingyenes, kompakt Windows sorozatkövető – borítók, évadok, részek.
 
 [English](#english) · [Magyar](#magyar) · [Screenshots / Képernyőképek](#screenshots--képernyőképek)
 
-[⬇ Download Sorozataim V4.3.0 Final – Windows x64](https://github.com/bakec01/Sorozataim/releases/latest)
+**[⬇ Download / Letöltés – Sorozataim V4.4.0 Final (Windows x64)](https://github.com/bakec01/Sorozataim/releases/latest)**
 
 English and Hungarian interface and installer · Powered by TVmaze
 
-![Sorozataim 4.3.0 Final – English main screen, Graphite palette](screenshots/01_Main_English.png)
+![Magyar főképernyő – Grafit](screenshots/01_Fokepernyo.png)
 
 ## English
 
-Sorozataim is a free, compact Windows desktop application for managing your personal TV series collection. Keep track of what you are watching, what you plan to watch and which episodes you have already seen — including the audio versions you watched.
+Sorozataim is a free Windows desktop application for organizing TV series, tracking watched episodes and keeping separate records of viewing languages. It is not a streaming, playback or download application. No account is required.
 
-It is a viewing tracker, **not a streaming, playback or download application**. No account is required.
+![English main screen – Ice blue](screenshots/02_Main_screen.png)
 
-### What's new in V4.3.0 Final
+### What's new in V4.4.0 Final
 
-- **English and Hungarian interface and installer**, with one-click EN/HU switching in the application.
-- **Five collection views:** All, Watching, Watchlist, Caught up and Completed.
-- **Flexible viewing languages:** original audio, optional English dubbing and one additional selectable dubbing language per series. Previous language marks are retained when changing the additional language.
-- **Compact season tabs:** S01, S02, S03… with full season names on hover.
-- Manually add announced upcoming seasons even when the episode count and premiere date are unknown.
-- Improved English labels, compact bilingual layout and clearer backup settings.
+- Redesigned series layout: the left column contains the cover, and the header combines the series title, personal viewing status, year, official status, upcoming season and original broadcaster or streaming platform.
+- Three coordinated view sizes: Small, Large and Extra large, including covers, episode cards, flags, check marks and season tabs.
+- Full available window width, including wider QHD and 4K layouts (checked in browser simulation; native Windows testing performed at Full HD).
+- Consistent typography and controls across the existing 16 colour palettes and both interface languages.
+- Improved handling of undated, empty TVmaze seasons for ended or cancelled series, avoiding misleading upcoming-season tabs and notifications while preserving saved viewing data, manually added seasons and genuine upcoming seasons.
+- Corrected the English “Original audio” label.
+- Improved stable-release detection: the application no longer offers its own version as an update; 4.4.0 beta builds can detect the final release.
 
 ### Main features
 
-- Search [TVmaze](https://www.tvmaze.com/) by title, premiere year or TVmaze ID, with covers and series information.
-- Mark individual episodes or entire seasons as watched, including independent viewing-language marks.
-- See series status, original broadcaster or streaming platform, upcoming episodes and announced seasons.
-- Receive notifications for newly detected seasons, episodes, premieres and status changes while the application is running.
-- Custom titles, notes, series and season covers, search, manual order and recently watched sorting.
-- 16 colour palettes (8 light and 8 dark), selectable poster sizes and start view.
-- Manual JSON export and restore; optional automatic backups every five minutes when data changes, with a configurable folder and retention limit.
-- Automatic and manual checks for newer stable releases on GitHub, with a link to the download page.
+- Add series with TVmaze search by title, premiere year or TVmaze ID, with cover art and metadata.
+- Track episodes individually or mark a whole released season.
+- Independently mark the languages in which episodes were watched, including original audio, Hungarian and additional selected languages.
+- View seasons, official series status, known premiere dates and original broadcaster or streaming platform.
+- Receive notifications of newly detected seasons, episodes, premieres, status and date changes during TVmaze checks.
+- Edit titles and notes, customize series and season covers, add seasons manually and search your collection.
+- Sort by recently watched or use manual order; choose a default start view.
+- Choose from 16 colour palettes (8 light and 8 dark) and three view sizes.
+- Export and restore JSON backups; optionally save automatic backups every five minutes while the app is running and data has changed. Choose a backup folder and the number of automatic backups to retain.
+- Check for new stable versions on GitHub and open their download page.
 
 ### Collection views
 
-| View | Meaning |
+| View | Description |
 | --- | --- |
-| All | Your entire collection. |
-| Watching | Series you are currently watching. |
-| Watchlist | Series saved for later. |
-| Caught up | All aired episodes watched; a continuation is possible. |
-| Completed | An officially ended or cancelled series with all aired episodes watched. |
+| All | The entire collection |
+| Watching | Series currently being watched |
+| Watchlist | Series saved for later |
+| Caught up | All released episodes watched, with the series not definitively ended |
+| Completed | Finished series whose episodes have all been watched |
 
 ### Installation and updates
 
-1. Download `Sorozataim_4.3.0_x64-setup.exe` from the [latest release](https://github.com/bakec01/Sorozataim/releases/latest).
-2. Run the installer and choose English or Hungarian.
-3. Follow the setup wizard and launch the application.
-4. Add your first series, or restore a previous JSON backup.
+1. Download the Windows x64 setup EXE from the [latest release](https://github.com/bakec01/Sorozataim/releases/latest).
+2. Run the installer and select English or Hungarian.
+3. Launch Sorozataim; add series or restore an existing JSON backup.
 
-**Requirements:** 64-bit Windows and the Microsoft Edge WebView2 runtime. No separate browser, Node.js, Rust or other development tools are required for normal use.
+The application uses Microsoft Edge WebView2. Node.js, Rust and other development tools are not required to run the compiled application.
 
-When updating an existing installation, export a manual JSON backup first, close Sorozataim and run the new installer. Keep your existing installation and application data. The installer is not digitally signed, so Windows may display a security warning. Only run installers from a trusted source.
+Before updating an existing installation, make a manual JSON backup, close Sorozataim and run the new installer. Existing application data is designed to be retained. Do not remove the application's data when updating. If upgrading from a 4.4.0 beta, the installer may offer to reinstall the same numeric version; this is expected.
+
+The installer is not digitally signed, so Windows may display a security warning. Only download it from the official repository.
 
 ### Data and privacy
 
-No registration is needed. Your collection and viewing history are stored locally on your PC. You can export your collection as JSON and restore it on another computer.
+No registration is needed. Your collection and viewing history are stored locally. JSON backups let you move your data between computers. Internet access is used for TVmaze metadata, remote cover images and GitHub update checks; previously saved data can be used offline. Automatic checks and backups do not run while the application is closed.
 
-An internet connection is needed for TVmaze searches, data refreshes, remote covers and checks for new GitHub releases. Your saved viewing data can be used offline. Automatic backups and new-episode checks do not run while the application is closed.
-
-Broadcaster and streaming platform names are based on TVmaze's data; they do not indicate current streaming availability in your country.
-
----
+Broadcaster and streaming-platform labels refer to the original broadcaster or platform, not necessarily present-day availability in a particular country.
 
 ## Magyar
 
-A Sorozataim ingyenesen használható, kompakt Windows-asztali alkalmazás a sorozatgyűjteményed és megtekintési előzményeid nyilvántartására. Kövesd, melyik sorozatot nézed, mit tervezel megnézni, és mely részeket láttad már eredeti nyelven vagy szinkronnal.
+A Sorozataim egy ingyenes Windows-asztali alkalmazás sorozatok rendszerezésére, a megtekintett epizódok és a megtekintés nyelvének követésére. Nem videólejátszó, streaming- vagy letöltőprogram. Használatához nem szükséges regisztráció.
 
-A program **nem streaming-, lejátszó- vagy letöltőalkalmazás**. Regisztráció nélkül használható.
+### Újdonságok a V4.4.0 Final verzióban
 
-![Sorozataim 4.3.0 Final – magyar főképernyő, Grafit színpaletta](screenshots/02_Main_Hungarian.png)
-
-### Újdonságok a V4.3.0 Final kiadásban
-
-- **Magyar és angol programfelület, valamint kétnyelvű telepítő.** Egykattintásos EN/HU nyelvváltás.
-- **Öt kategória:** Összes, Nézés alatt, Megnézendő, Végignézett és Befejezett.
-- **Rugalmas nyelvi jelölések:** eredeti hang, opcionális angol szinkron és sorozatonként választható további szinkronnyelv, a korábbi jelölések megőrzésével.
-- **Helytakarékos évadfülek:** S01, S02, S03… Az egérmutató alatt a teljes évadnév látható.
-- Bejelentett, még el nem indult évadok kézi felvétele ismeretlen epizódszámmal és premierdátummal is.
-- Pontosított angol feliratok, kompakt kétnyelvű elrendezés és érthetőbb mentési beállítások.
+- Megújult elrendezés: bal oldalon csak a borító látható, a fejlécben pedig egységesen jelenik meg a cím, a saját nézési állapot, az évszám, a hivatalos státusz, a következő évad és az eredeti műsorszolgáltató.
+- Három összehangolt nézetméret: Kicsi, Nagyobb és Extra nagy. A borítók, epizódkártyák, zászlók, pipák és évadfülek együtt méreteződnek.
+- A lista a rendelkezésre álló teljes ablakszélességet kihasználja, QHD és 4K felbontásnál is (böngészős szimulációban ellenőrizve; natív Windows-próba Full HD-ban).
+- Egységes tipográfia és kezelőgombok a meglévő 16 színpalettával, magyar és angol felületen.
+- A lezárt vagy elkaszált sorozatok téves, dátum és tényleges epizód nélküli TVmaze-évadainak intelligensebb szűrése. A mentett nézési adatok, a kézzel felvett és a valódi közelgő évadok megmaradnak.
+- Az eredeti nyelv angol megnevezésének javítása (Original audio).
+- Pontosabb stabilverzió-ellenőrzés: a program nem ajánlja fel önmagát frissítésként, a 4.4.0 béták pedig felismerik a végleges kiadást.
 
 ### Főbb funkciók
 
-- Keresés a [TVmaze](https://www.tvmaze.com/) adatbázisában cím, indulási év vagy TVmaze-azonosító alapján.
-- Epizódok és teljes évadok megjelölése, megtekintési nyelvek külön követése zászlókkal.
-- Sorozatállapot, eredeti műsorszolgáltató vagy streamingplatform, várható epizódok és bejelentett évadok.
-- Értesítések új évadokról, epizódokról, premierekről és állapotváltozásokról a program futása közben.
-- Saját sorozatcím, jegyzetek, sorozat- és évadborítók, keresés, kézi sorrend és legutóbbi pipálás szerinti rendezés.
-- 16 színpaletta (8 világos és 8 sötét), választható indexképméret és kezdőnézet.
-- Kézi JSON-mentés és visszaállítás, opcionális automatikus mentés ötpercenként változás esetén; választható mappa és megőrzési korlát.
-- Automatikus és kézi GitHub-verzióellenőrzés, közvetlen hivatkozás a hivatalos letöltésre.
+- Sorozatok hozzáadása TVmaze-kereséssel cím, premierév vagy TVmaze-azonosító alapján, borítókkal és sorozatadatokkal.
+- Epizódok egyenkénti és teljes megjelent évadok együttes kipipálása.
+- Független nyelvi jelölések: eredeti nyelv, magyar és további választható nyelvek.
+- Évadok, hivatalos sorozatstátusz, ismert premierdátumok, eredeti televíziós vagy streaming-műsorszolgáltató megjelenítése.
+- Értesítések a TVmaze-ellenőrzések során észlelt új évadokról, epizódokról, premierekről, státusz- és dátumváltozásokról.
+- Saját címek, jegyzetek, sorozat- és évadborítók, kézzel felvehető évadok, keresés.
+- Legutóbb pipált sorozatok szerinti vagy kézi sorrend, választható kezdőnézet.
+- 16 színpaletta (8 világos és 8 sötét), három nézetméret.
+- JSON-mentés és visszaállítás; opcionális automatikus mentés ötpercenként, ha az alkalmazás fut és az adatok megváltoztak. Beállítható mentési mappa és a megtartandó automatikus mentések száma.
+- Stabil verziók ellenőrzése és letöltési oldal megnyitása a GitHubon.
 
-### Kategóriák
+### Listanézetek
 
-| Kategória | Jelentés |
+| Nézet | Jelentés |
 | --- | --- |
-| Összes | A teljes sorozatgyűjtemény. |
-| Nézés alatt | Jelenleg nézett sorozatok. |
-| Megnézendő | Későbbre elmentett sorozatok. |
-| Végignézett | Minden megjelent rész látott, de még lehet folytatás. |
-| Befejezett | Hivatalosan lezárt vagy elkaszált sorozat, minden megjelent része látott. |
+| Összes | A teljes gyűjtemény |
+| Nézés alatt | Az éppen nézett sorozatok |
+| Megnézendő | Későbbre elmentett sorozatok |
+| Végignézett | Minden megjelent rész megtekintve, de a sorozat még nincs végleg lezárva |
+| Befejezett | Lezárult és teljesen megnézett sorozatok |
 
 ### Telepítés és frissítés
 
-1. Töltsd le a `Sorozataim_4.3.0_x64-setup.exe` fájlt a [legfrissebb kiadás oldaláról](https://github.com/bakec01/Sorozataim/releases/latest).
-2. Indítsd el a telepítőt, és válaszd ki a magyar vagy angol nyelvet.
-3. Kövesd a telepítő utasításait, majd indítsd el az alkalmazást.
-4. Adj hozzá sorozatot, vagy állíts vissza egy korábbi JSON-mentést.
+1. Töltsd le a Windows x64 telepítő EXE-t a [legújabb kiadásból](https://github.com/bakec01/Sorozataim/releases/latest).
+2. Indítsd el a telepítőt, válassz magyar vagy angol nyelvet.
+3. Indítsd el a Sorozataimat, adj hozzá sorozatokat vagy tölts vissza meglévő JSON-mentést.
 
-**Rendszerkövetelmények:** 64 bites Windows és Microsoft Edge WebView2 futtatókörnyezet. A használathoz nem kell külön böngésző, Node.js, Rust vagy más fejlesztői eszköz.
+A program a Microsoft Edge WebView2 összetevőt használja. A kész alkalmazás futtatásához nincs szükség Node.js-re, Rustra vagy egyéb fejlesztői eszközökre.
 
-Frissítés előtt készíts kézi JSON-mentést, zárd be a programot, majd futtasd az új telepítőt a meglévő alkalmazásadatok megtartásával. A telepítő nincs digitálisan aláírva, ezért a Windows biztonsági figyelmeztetést jeleníthet meg. Csak megbízható forrásból származó telepítőt futtass.
+Frissítés előtt készíts kézi JSON-mentést, zárd be a programot, majd futtasd az új telepítőt. A frissítés célja a meglévő alkalmazásadatok megőrzése; ne töröld az alkalmazás adatait. A 4.4.0 bétáról frissítve a telepítő felajánlhatja az azonos numerikus verzió újratelepítését; ez normális.
 
-### Adatvédelem és offline használat
+A telepítő nincs digitálisan aláírva, ezért a Windows figyelmeztetést jeleníthet meg. Kizárólag a hivatalos GitHub-tárolóból töltsd le.
 
-Nincs szükség regisztrációra. A sorozatlista és a megtekintési adatok helyben, a számítógépeden tárolódnak. JSON-mentésed másik számítógépre is átvihető.
+### Adatok és adatvédelem
 
-Internetes kapcsolat a TVmaze-keresésekhez, az adatfrissítéshez, a távoli borítókhoz és a GitHub-verzióellenőrzéshez szükséges. A mentett lista és a megtekintési jelölések internet nélkül is használhatók. Bezárt programnál nincs automatikus mentés vagy új epizódok ellenőrzése.
+Nincs szükség regisztrációra. A sorozatlista és a nézési előzmények helyben tárolódnak. A JSON-mentés számítógépek közötti átvitelre is használható. Internetkapcsolat a TVmaze-adatokhoz, távoli borítókhoz és GitHub-frissítéskereséshez szükséges; a korábban elmentett adatok offline is használhatók. Bezárt programnál nem fut automatikus ellenőrzés vagy mentés.
 
-A műsorszolgáltatói adatok a TVmaze-ből származnak; nem az aktuális magyarországi streamingszolgáltatói elérhetőséget mutatják.
-
----
+A műsorszolgáltató az eredeti vetítő televíziós csatornát vagy streamingplatformot jelzi, nem feltétlenül az aktuális magyarországi elérhetőséget.
 
 ## Screenshots / Képernyőképek
 
-### Add a series / Új sorozat hozzáadása
+### Watchlist / Megnézendő – Classic grey / Klasszikus szürke
 
-![TVmaze search and series selection](screenshots/03_Add_Series.png)
+![Watchlist – Classic grey, Extra large](screenshots/03_Watchlist.png)
 
-### Viewing languages / Megtekintési nyelvek
+### Caught up / Végignézett – Graphite / Grafit
 
-![Original audio, dubbing and bulk viewing marks](screenshots/04_Viewing_Languages.png)
+![Caught up – Graphite, Extra large](screenshots/04_Caught_up.png)
 
-### Caught up / Végignézett
+### Completed / Befejezett – Ice blue / Jegeskék
 
-![Caught up series and upcoming seasons](screenshots/05_Caught_Up.png)
+![Befejezett sorozatok – Jegeskék, Kicsi](screenshots/05_Completed.png)
 
-### Completed / Befejezett
+### Backup settings / Mentési beállítások – Peach cream
 
-![Completed series](screenshots/06_Completed.png)
-
-### 16 colour palettes / 16 színpaletta
-
-![Available light and dark colour palettes](screenshots/07_Colour_Palettes.png)
-
-### Light palette / Világos színvilág
-
-![Ice blue light palette](screenshots/08_Light_Theme.png)
-
-### Backup settings / Mentési beállítások
-
-![Configurable automatic JSON backups](screenshots/09_Backup_Settings.png)
-
-### Bilingual installer / Kétnyelvű telepítő
-
-| Language selection / Nyelvválasztás | English installer / Angol telepítő |
-| --- | --- |
-| ![Installer language selector](screenshots/10_Installer_Language.png) | ![English installation wizard](screenshots/11_Installer_English.png) |
-
----
+![Backup settings – Peach cream](screenshots/06_Backup_settings.png)
 
 ## Credits / Adatforrás
 
-- Series metadata / Sorozatadatok: [TVmaze](https://www.tvmaze.com/)
-- Technology / Technológia: [Tauri](https://tauri.app/) · Rust · WebView2
-- Concept and logo / Koncepció és logó: bakec01
-- Developed with the assistance of ChatGPT / Fejlesztés ChatGPT közreműködésével
+- TV series metadata / Sorozatadatok: [TVmaze](https://www.tvmaze.com/)
+- Desktop framework / Asztali keretrendszer: [Tauri](https://tauri.app/), Rust, WebView2
+- Concept and logo / Ötlet és logó: bakec01
+- Developed with the assistance of ChatGPT / ChatGPT közreműködésével készült.
 
-Sorozataim is an independent application, not an official TVmaze product. Poster artwork belongs to its respective rights holders.
+Sorozataim is an independent application, not an official TVmaze product. Series posters and other third-party assets belong to their respective rights holders.
 
-A Sorozataim önálló alkalmazás, nem a TVmaze hivatalos programja. A borítóképek jogai az eredeti jogtulajdonosokat illetik.
+A Sorozataim független alkalmazás, nem a TVmaze hivatalos terméke. A borítók és más külső tartalmak jogai az eredeti jogosultakat illetik.
 
 ## Feedback / Visszajelzések
 
-Bug reports, suggestions and feedback are welcome in [Issues](https://github.com/bakec01/Sorozataim/issues).
+Suggestions and bug reports / Ötletek és hibajelzések: [GitHub Issues](https://github.com/bakec01/Sorozataim/issues).
 
-Az észrevételeket, hibajelzéseket és fejlesztési ötleteket az [Issues](https://github.com/bakec01/Sorozataim/issues) menüpontban szívesen fogadom.
-
-**Happy watching! / Jó sorozatozást mindenkinek! 🙂**
+Happy watching! · Jó sorozatozást!
